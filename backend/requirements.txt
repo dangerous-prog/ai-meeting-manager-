@@ -1,0 +1,12 @@
+# requirements.txt
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+SQLAlchemy
+psycopg2-binary
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+openai
